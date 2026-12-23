@@ -1,0 +1,6 @@
+# Tools for all repositories. This file holds ranges. The mise.lock of each repository holds exact versions.
+[tools]
+hk = "2"      # the version in hk.pkl must have the same major version
+pkl = "0"
+dprint = "0"
+arbitre = "3" # linter for GitHub Actions

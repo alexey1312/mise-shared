@@ -1,0 +1,5 @@
+# Tools for the Swift repositories.
+[tools]
+swiftformat = "0.64" # a minor release can change the format of the code
+swiftlint = "0.65"   # a minor release can add rules
+xcsift = "1"
