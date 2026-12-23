@@ -38,7 +38,7 @@ git ls-remote https://github.com/alexey1312/mise-shared refs/tags/v1.0.0
 2. Set the same hk version in `hk.pkl` and in `mise.lock`. mise does not change `hk.pkl`.
 3. Run `mise plugins ls`. Uninstall old plugins of the shared tools, for example `swiftformat`.
    If a plugin is installed, `mise.lock` records it, and the install fails on other machines.
-4. Delete `mise.lock` and run `mise lock`. An old lockfile keeps the old versions.
+4. Delete `mise.lock` and run `mise lock --bump`. Without `--bump`, mise takes the versions that are already installed on your machine.
 5. Commit `mise.lock`. If the repository has npm or PyPI tools, also commit `.mise/locks`.
    Do not let a formatter change the files in that folder.
 
